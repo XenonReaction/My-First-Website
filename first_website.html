@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>First Website</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <div class="container">
+        <h2>First Website (HTML + CSS + JavaScript)</h2>
+        <p>
+            This project is my first multi-page website built with semantic HTML, custom CSS,
+            and a small amount of JavaScript. It serves as a personal portfolio where I can
+            showcase projects, experiment with web design, and learn how to deploy static
+            sites to the web.
+        </p>
+    </div>
+
+    <div class="container">
+        <h3>Description</h3>
+        <p>
+            The site is structured as a simple, responsive layout using a shared stylesheet
+            (<code>style.css</code>) and a reusable header loaded into each page with
+            JavaScript. The navigation bar links to an About page, a Contact page, and
+            individual project pages stored in a <code>projects</code> folder. A consistent
+            header and container layout keep the design clean and easy to extend as new
+            projects are added.
+        </p>
+
+        <p>
+            Styling is handled with custom CSS that defines global typography, colors, and
+            spacing, along with reusable utility classes like <code>.container</code> and
+            <code>.extra-bottom</code>. Project pages reuse these styles so that each one
+            feels like part of the same site. The contact section includes icons for GitHub,
+            LinkedIn, and email, all sized and aligned using dedicated CSS rules.
+        </p>
+
+        <p class="extra-bottom">
+            A small JavaScript file (<code>script.js</code>) is responsible for loading the
+            shared header into the <code>#header-placeholder</code> element on each page.
+            This reduces duplication and makes it easier to update the navigation in one
+            place. The site is designed to be hosted as a static site (for example, on
+            GitHub Pages), using only HTML, CSS, and JavaScript with no backend required.
+        </p>
+    </div>
+
+    <div class="container">
+        <h3>Skills Used</h3>
+        <ul>
+            <li>Semantic HTML structure</li>
+            <li>CSS layout and component styling</li>
+            <li>Basic JavaScript for DOM manipulation</li>
+            <li>Working with relative file paths and folders</li>
+            <li>Designing reusable UI components (header, containers)</li>
+            <li>Static site organization for deployment</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Languages</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Programs & Tools Used</h3>
+        <ul>
+            <li>VS Code (or preferred code editor)</li>
+            <li>Web browser developer tools</li>
+            <li>Git & GitHub</li>
+            <li>GitHub Pages (for hosting)</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Direct Link to Project</h3>
+        <p class="extra-bottom">
+            <a href="https://github.com/XenonReaction" target="_blank">
+                Personal Website Repository (GitHub)
+            </a>
+        </p>
+        <p>
+            Return to <a href="projects.html" class="nav-button">Projects</a>
+        </p>
+    </div>
+
+</body>
+
+</html>

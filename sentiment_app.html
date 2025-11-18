@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Sentiment APP</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <div class="container">
+        <h2>Sentiment Analysis Desktop App (Python + Tkinter)</h2>
+        <p>
+            This project was for the Computer Science Capstone (C964) at Western Governors University.
+        </p>
+    </div>
+
+    <div class="container">
+        <h3>Description</h3>
+        <p>
+            This desktop sentiment analysis tool allows users to classify comments stored in CSV
+            files as Positive, Neutral, or Negative using a trained machine learning model. The
+            application requires no internet access or Python installation and provides an
+            intuitive interface for loading data, running predictions, and viewing results.
+            Users can analyze unlabeled datasets or evaluate model accuracy if the CSV includes
+            a <code>Sentiment</code> column with ground-truth labels.
+        </p>
+
+        <p>
+            After loading a CSV file, the application automatically generates summary results in
+            a text panel on the left side of the window, while a bar chart visualizing sentiment
+            distribution appears on the right. If the dataset contains labeled sentiment values,
+            additional tools become available, including Totals (predicted vs. actual), Accuracy
+            per class, and a Confusion Matrix heatmap. These features provide deeper insight into
+            how well the model performs across various datasets.
+        </p>
+
+        <p>
+            The app also includes a built-in data-cleaning utility that identifies and removes
+            blank entries, whitespace-only comments, and non-English text. This optional
+            preprocessing feature helps users improve the quality of their datasets before
+            analysis. Several example CSV files are included for testing, including labeled,
+            unlabeled, and raw comment sets, along with files demonstrating headerless data and
+            the training dataset used to build the model.
+        </p>
+
+        <p class="extra-bottom">
+            Designed as a fully packaged executable, the application bundles all required Python
+            scripts, preprocessing utilities, and trained model files. Users simply launch the
+            program, choose a CSV file, and review the analysis results. The project demonstrates
+            practical machine learning deployment, GUI design in Tkinter, data visualization, and
+            robust CSV handling as part of a comprehensive capstone software solution.
+        </p>
+    </div>
+
+    <div class="container">
+        <h3>Skills Used</h3>
+        <ul>
+            <li>Machine Learning Model Deployment</li>
+            <li>Text Preprocessing & Data Cleaning</li>
+            <li>GUI Application Development (Tkinter)</li>
+            <li>CSV Parsing & Validation</li>
+            <li>Data Visualization (Bar Charts & Heatmaps)</li>
+            <li>Executable Packaging & Offline Deployment</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Languages</h3>
+        <ul>
+            <li>Python</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Programs & Tools Used</h3>
+        <ul>
+            <li>PyCharm</li>
+            <li>Tkinter</li>
+            <li>scikit-learn</li>
+            <li>Pandas</li>
+            <li>Matplotlib</li>
+            <li>pyinstaller (for EXE packaging)</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Direct Link to Project</h3>
+        <p class="extra-bottom">
+            <a href="https://github.com/XenonReaction/C964---Computer-Science-Capstone" target="_blank">
+                Sentiment Analysis Desktop App
+            </a>
+        </p>
+        <p>
+            Return to <a href="projects.html" class="nav-button">Projects</a>
+        </p>
+    </div>
+
+</body>
+
+</html>

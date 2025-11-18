@@ -1,0 +1,196 @@
+﻿/* Global page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+}
+
+/* Simple header + nav styling (used on all pages) */
+.site-header {
+    background-color: #003366;
+    color: white;
+    padding: 0.5rem 1rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0; /* ensure it spans full width */
+    z-index: 1000; /* keep it above other content */
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Global page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    padding-top: 70px; /* make room for the fixed header */
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between; /* left on one side, right on the other */
+    align-items: center;
+}
+
+.nav-left .site-title {
+    color: white; /* white text */
+    font-size: 1.3rem; /* slightly larger text */
+    font-weight: bold;
+}
+
+.nav-right button {
+    margin-left: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+    .nav-right button:hover {
+        background-color: #00509e;
+        color: white;
+    }
+
+/* Navigation links styled as buttons */
+
+.nav-button {
+    margin-left: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    background-color: #003366; /* match header background or tweak */
+    color: white;
+    text-decoration: none;
+}
+
+    .nav-button:hover {
+        background-color: #00509e;
+    }
+
+
+/* Content containers */
+.container {
+    max-width: 900px;
+    margin: 1.5rem auto;
+    padding: 1rem 1.5rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+    .container + .container {
+        margin-top: 1.5rem;
+    }
+
+/* Button for running the sieve */
+#run-sieve-btn {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+    #run-sieve-btn:disabled {
+        opacity: 0.5;
+        cursor: default;
+    }
+
+/* Grid of numbers 1–100 */
+#sieve-grid {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr); /* 10×10 grid */
+    gap: 6px;
+    justify-items: center;
+}
+
+/* Individual number cell */
+.sieve-cell {
+    width: 3rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background-color: #f5f5f5;
+    font-family: "Courier New", monospace;
+    font-size: 1.1rem;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+    /* 1: special "neither prime nor composite" styling */
+    .sieve-cell.not-prime {
+        background-color: #dddddd;
+        color: #555555;
+    }
+
+    /* Currently selected prime (being processed now) */
+    .sieve-cell.current-prime {
+        background-color: #ffeb3b; /* yellow */
+        transform: scale(1.1);
+    }
+
+    /* Confirmed prime */
+    .sieve-cell.prime {
+        background-color: #4caf50; /* green */
+        color: white;
+    }
+
+    /* Composite numbers (crossed out) */
+    .sieve-cell.composite {
+        background-color: #f44336; /* red */
+        color: white;
+        text-decoration: line-through;
+    }
+
+    /* Optional: subtle hover for fun when not animating */
+    .sieve-cell:hover {
+        transform: scale(1.03);
+    }
+
+/* Profile picture styling */
+
+.profile-pic {
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* Contact links styling */
+
+.contact-icon {
+    width: 100px; /* adjust size here */
+    height: 32px; /* keep consistent square look */
+    margin-right: 8px; /* spacing between icon and text */
+    vertical-align: middle;
+}
+
+.contact-links a {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px; /* space between rows of links */
+    text-decoration: none;
+    color: inherit;
+}
+
+.contact-links img {
+    border-radius: 4px; /* optional: smooth edges */
+}
+
+.contact-links {
+    display: flex;
+    gap: 40px;
+}
+
+/* Extra spacing for paragraphs */
+
+.extra-bottom {
+    margin-bottom: 40px;
+}

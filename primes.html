@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Prime Number Sieve</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <div class="container">
+        <h1>Prime Numbers</h1>
+        <p>I think prime numbers are cool, and so should you!</p>
+        <p>This page talks about the original method for discovering primes, and demostrates how it works on the numbers up to 100.</p>
+    </div>
+
+    <div class="container">
+        <h2>Sieve of Eratosthenes</h2>
+        <p class="extra-bottom">The way that ancient peoples found prime numbers was by using a sieve. Starting by highlight the first prime number <b>2</b>, we then move up our list of nubmers by jumps of 2. Every number that we reach by jumping forward by 2 gets crossed off our list. The reason these numbers get crossed off is because they are all multiples of 2, and therefore, not prime (composite). Once we reach the end of the list, we must return to our current prime 2. If we progress forward on our list now, the next number we reach that has not been crossed out must be prime. The next number in this case happens to be 3, so 3 is the second prime number. We now repeat the process we used for 2 with 3 to cross out all of the multiples of 3. Repeating this process until we can cross of no more numbers will give us the complete list of prime numbers under 100.</p>
+        <h2>Eratosthenes</h2>
+        <p>Eratosthenes of Cyrene (c. 276–194 BCE) was a Greek mathematician, geographer, and astronomer best known for being one of the most intellectually versatile scholars of the ancient world. He served as the chief librarian of the Library of Alexandria and made groundbreaking contributions, including the remarkably accurate calculation of Earth’s circumference using only shadows and geometry. His sieve, now called the Sieve of Eratosthenes, is one of the earliest and most elegant algorithms for finding all prime numbers up to a given limit. It works by systematically eliminating the multiples of each prime, leaving only primes behind. The method is still taught today because it is simple, efficient, and beautifully demonstrates the structure of the natural numbers—making it a powerful example of both ancient ingenuity and modern algorithmic thinking.</p>
+    </div>
+
+    <div class="container">
+        <h2>Sieve up to 100</h2>
+        <p>This grid shows the numbers 1 to 100. Click the button to run the Sieve of Eratosthenes.</p>
+
+        <p>The sieve process will highlight each number based on its classification:</p>
+        <ul>
+            <li style="color: green;">Prime numbers will be marked green.</li>
+            <li style="color: red;">Composite numbers will be marked red and crossed out.</li>
+            <li style="color: gray;">The number 1 is shown in gray, since it is neither prime nor composite.</li>
+        </ul>
+
+        <button id="run-sieve-btn">Run Sieve</button>
+
+        <div id="sieve-grid"></div>
+    </div>
+
+</body>
+
+</html>

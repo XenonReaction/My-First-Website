@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>WGUPS</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <div class="container">
+        <h2>WGUPS Routing Program (Python)</h2>
+        <p>
+            This project was for Data Structures and Algorithms II (C950) at Western Governors University.
+        </p>
+    </div>
+
+    <div class="container">
+        <h3>Description</h3>
+        <p>
+            This project simulates the Western Governors University Parcel Service (WGUPS)
+            delivery system by modeling truck movement, package delivery, and route
+            optimization. The program loads package data from supporting documents,
+            tracks real-time delivery status, updates timestamps as trucks move along
+            their routes, and calculates the total mileage traveled. A custom-built hash
+            table is used to store package details—including address, deadline, city,
+            zip code, weight, and dynamic status—allowing O(1) average lookup and
+            insertion performance.
+        </p>
+
+        <p>
+            The application uses a greedy nearest-neighbor algorithm to determine truck
+            routes. Although not guaranteed to be perfectly optimal, this algorithm runs
+            efficiently and reliably for the problem size, delivering results close to
+            optimal with an overall time complexity of O(n²). The system supports three
+            trucks, implements special delivery constraints (such as delayed addresses or
+            packages that must be delivered together), and validates that all scenario
+            requirements are fulfilled. A final mileage report and verification checks
+            confirm that every package is delivered correctly and on time.
+        </p>
+
+        <p>
+            Users interact with the program through a command-line interface that allows
+            them to search for any package at any time of day, viewing whether it is at
+            the hub, en route, or delivered—with timestamps included. The interface also
+            displays total distance traveled across all trucks and supports time-window
+            inspection to show which packages were onboard during specific intervals.
+            Extensive comments throughout the code explain logic flow, algorithmic design,
+            and key decision points.
+        </p>
+
+        <p class="extra-bottom">
+            Alternative algorithms such as brute force and dynamic programming were
+            evaluated in the accompanying write-up. While brute force guarantees an
+            optimal solution, its factorial time complexity makes it impractical. Dynamic
+            programming offers an improvement but remains too computationally expensive
+            for larger route sizes. Future improvements could include automating truck-load
+            permutations, allowing the program to discover more efficient package groupings
+            without manual configuration. Overall, the system demonstrates strong use of
+            data structures, algorithm design, and real-world logistics modeling.
+        </p>
+    </div>
+
+    <div class="container">
+        <h3>Skills Used</h3>
+        <ul>
+            <li>Algorithm Design (Greedy Nearest Neighbor)</li>
+            <li>Time Simulation & Route Modeling</li>
+            <li>Custom Data Structure Development (Hash Table)</li>
+            <li>Complexity Analysis (Big-O)</li>
+            <li>Command-Line Interface Design</li>
+            <li>Debugging & Test Case Validation</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Languages</h3>
+        <ul>
+            <li>Python</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Programs & Tools Used</h3>
+        <ul>
+            <li>PyCharm</li>
+            <li>Git & GitHub</li>
+            <li>VS Code (optional editing)</li>
+            <li>Custom CSV Parsing</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h3>Direct Link to Project</h3>
+        <p class="extra-bottom">
+            <a href="https://github.com/XenonReaction/C950-Data-Structures-and-Algorithms-II" target="_blank">
+                WGUPS Routing Program
+            </a>
+        </p>
+        <p>
+            Return to <a href="projects.html" class="nav-button">Projects</a>
+        </p>
+    </div>
+
+</body>
+
+</html>
